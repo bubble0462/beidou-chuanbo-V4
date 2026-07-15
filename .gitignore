@@ -1,0 +1,49 @@
+# ===== AI / 本地交接（不入库）=====
+.ai/
+
+# ===== Keil / MDK 构建产物 =====
+MDK-ARM/beidou/
+MDK-ARM/RTE/
+MDK-ARM/DebugConfig/
+MDK-ARM/Listings/
+MDK-ARM/Objects/
+MDK-ARM/*.bak
+MDK-ARM/*.png
+MDK-ARM/*.log
+MDK-ARM/*.lst
+MDK-ARM/*.uvguix.*
+*.uvguix.*
+
+# ===== 测试编译输出 =====
+Tests/*.exe
+Tests/*.o
+Tests/*.obj
+Tests/*.out
+Tests/*.pdb
+
+# ===== 未使用的 CMSIS 大包（工程未引用，体积大）=====
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/NN/
+Drivers/CMSIS/docs/
+Drivers/CMSIS/DAP/
+Drivers/CMSIS/RTOS/
+Drivers/CMSIS/RTOS2/
+Drivers/CMSIS/Core/Template/
+Drivers/CMSIS/Device/ST/STM32L4xx/Source/
+
+# ===== 通用临时/系统文件 =====
+*.tmp
+*.temp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+JLinkLog.txt
+*.log
+
+# ===== 可选本地配置 =====
+.env
+.env.*
+
+MDK-ARM/build_log.txt
